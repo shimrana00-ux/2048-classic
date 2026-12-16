@@ -2,7 +2,6 @@
 
 Play the classic **2048 puzzle**: slide numbered tiles, combine matching values, and work your way toward the 2048 tile. This is the familiar 4×4 challenge for quick breaks and high-score runs.
 
-< p ></p>
 ## ▶️ [Play 2048 Classic](https://share.gemini.google/Qg1V5JGHIH0A)
 
 ![2048 Classic preview](demo.svg)
